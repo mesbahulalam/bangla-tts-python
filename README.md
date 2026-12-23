@@ -53,4 +53,6 @@ What `build_exe.bat` does:
    dist\BanglaTTS.exe
    ```
 
-> **Note for GitHub:** Do not commit `dist\BanglaTTS.exe` or `models\*.onnx` to the git repository (`dist/` and `models/` are ignored in `.gitignore`). Upload `BanglaTTS.exe` to **GitHub Releases** instead.
+
+
+   
