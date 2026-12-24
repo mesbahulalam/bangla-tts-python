@@ -1,6 +1,7 @@
 # Bangla TTS Desktop
 
 A native Windows desktop Text-to-Speech (TTS) application for Bengali with natural **Male** and **Female** voices, supporting both **Online Neural** and **Offline ONNX** synthesis at runtime, and packaging into a single standalone `.exe` via PyInstaller.
+<img width="762" height="632" alt="image" src="https://github.com/user-attachments/assets/5c59e5f0-079d-433e-87ed-43eb823719a1" />
 
 ## Features
 
